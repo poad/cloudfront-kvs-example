@@ -14,16 +14,16 @@
     "lint-fix": "oxfmt && oxlint --fix"
   },
   "dependencies": {
-    "@solidjs/router": "^2.0.0",
+    "@solidjs/router": "^2.0.1",
     "@solidjs/web": "^2.0.3",
     "solid-js": "^2.0.3"
   },
   "devDependencies": {
     "@solidjs/vite-plugin": "^3.0.1",
     "eslint-plugin-boundaries": "^7.4.4",
-    "eslint-plugin-solid": "^0.20.0",
-    "oxfmt": "^0.78.0",
-    "oxlint": "^1.93.0",
+    "eslint-plugin-solid": "^0.20.1",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
     "oxlint-plugin-awscdk": "^1.0.4",
     "solid-devtools": "^0.34.5",
     "typescript": "^7.0.2",
